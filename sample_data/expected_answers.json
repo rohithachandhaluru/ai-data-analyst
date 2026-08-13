@@ -1,0 +1,134 @@
+{
+  "revenue_definition": "sum of amount where status = 'completed'",
+  "monthly_revenue": {
+    "1": 739969.72,
+    "2": 778195.3,
+    "3": 642058.88,
+    "4": 786285.59
+  },
+  "february_revenue": 778195.3,
+  "march_revenue": 642058.88,
+  "march_pct_change": -17.49,
+  "planted_cause": {
+    "region": "South",
+    "category": "Electronics",
+    "south_pct_change": -30.0,
+    "south_electronics_pct_change": -41.9
+  },
+  "by_region": {
+    "South": {
+      "february": 337784.46,
+      "march": 236433.6,
+      "pct_change": -30.0,
+      "contribution_to_total_change_pct_points": -13.02,
+      "categories": {
+        "Electronics": {
+          "february": 196945.71,
+          "march": 114421.09,
+          "pct_change": -41.9
+        },
+        "Apparel": {
+          "february": 55981.18,
+          "march": 47618.48,
+          "pct_change": -14.94
+        },
+        "Home": {
+          "february": 49546.74,
+          "march": 44016.79,
+          "pct_change": -11.16
+        },
+        "Grocery": {
+          "february": 35310.83,
+          "march": 30377.24,
+          "pct_change": -13.97
+        }
+      }
+    },
+    "North": {
+      "february": 170644.29,
+      "march": 160644.02,
+      "pct_change": -5.86,
+      "contribution_to_total_change_pct_points": -1.29,
+      "categories": {
+        "Electronics": {
+          "february": 58678.39,
+          "march": 56645.02,
+          "pct_change": -3.47
+        },
+        "Apparel": {
+          "february": 41674.6,
+          "march": 40173.73,
+          "pct_change": -3.6
+        },
+        "Home": {
+          "february": 38969.35,
+          "march": 34514.74,
+          "pct_change": -11.43
+        },
+        "Grocery": {
+          "february": 31321.95,
+          "march": 29310.53,
+          "pct_change": -6.42
+        }
+      }
+    },
+    "East": {
+      "february": 151383.23,
+      "march": 136139.8,
+      "pct_change": -10.07,
+      "contribution_to_total_change_pct_points": -1.96,
+      "categories": {
+        "Electronics": {
+          "february": 46753.29,
+          "march": 41929.13,
+          "pct_change": -10.32
+        },
+        "Apparel": {
+          "february": 41612.08,
+          "march": 37242.92,
+          "pct_change": -10.5
+        },
+        "Home": {
+          "february": 35222.28,
+          "march": 32090.95,
+          "pct_change": -8.89
+        },
+        "Grocery": {
+          "february": 27795.58,
+          "march": 24876.8,
+          "pct_change": -10.5
+        }
+      }
+    },
+    "West": {
+      "february": 118383.32,
+      "march": 108841.46,
+      "pct_change": -8.06,
+      "contribution_to_total_change_pct_points": -1.23,
+      "categories": {
+        "Electronics": {
+          "february": 39330.87,
+          "march": 34159.44,
+          "pct_change": -13.15
+        },
+        "Apparel": {
+          "february": 30283.75,
+          "march": 27850.25,
+          "pct_change": -8.04
+        },
+        "Home": {
+          "february": 25903.35,
+          "march": 24345.47,
+          "pct_change": -6.01
+        },
+        "Grocery": {
+          "february": 22865.35,
+          "march": 22486.3,
+          "pct_change": -1.66
+        }
+      }
+    }
+  },
+  "total_orders": 22236,
+  "completed_orders": 19344
+}
